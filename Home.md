@@ -1,3 +1,9 @@
-Welcome to the luckysbarbershop.github.io wiki!
+# Luckys Barbershop Website WIKI
 
-CNAME was luckysbarbershop.biz.s3-website-us-east-1.amazonaws.com
+## Technical Details
+* 
+* AWS S3 CNAME was luckysbarbershop.biz.s3-website-us-east-1.amazonaws.com
+
+## Websites Josh likes the style on
+* https://knifeflag.com/
+* http://www.eastendbarber.net/
